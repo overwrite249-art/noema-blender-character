@@ -1,0 +1,107 @@
+{
+  "torso_skin_inside_pullover": {
+    "checked": 6912,
+    "violations": 0,
+    "worst_mm": -4.34
+  },
+  "skirt_top_inside_pullover": {
+    "checked": 10080,
+    "violations": 0,
+    "worst_mm": -12.84
+  },
+  "hip_skin_inside_skirt": {
+    "checked": 2816,
+    "violations": 0,
+    "worst_mm": -10.6
+  },
+  "arm_skin_inside_sleeves": {
+    "checked": 11668,
+    "violations": 0,
+    "worst_mm": -0.05
+  },
+  "leg_skin_inside_socks": {
+    "checked": 6720,
+    "violations": 0,
+    "worst_mm": -2.55
+  },
+  "thigh_inside_skirt_top": {
+    "checked": 2882,
+    "violations": 0,
+    "worst_mm": -13.83
+  },
+  "sock_bottom_inside_shoe": {
+    "checked": 1678,
+    "violations": 0,
+    "worst_mm": -2.34
+  },
+  "hair_vs_head_body": {
+    "objects_checked": 96,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "headphones_vs_body": {
+    "objects_checked": 9,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "halo_vs_head": {
+    "objects_checked": 16,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "hands_vs_skirt": {
+    "objects_checked": 12,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "skirt_vs_legs": {
+    "objects_checked": 1,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "armhole_hidden_by_sleeve": {
+    "pullover_verts_in_arm": 1290,
+    "visible_(not_in_sleeve)": 150
+  },
+  "socks_shoes_vs_ground": {
+    "objects_checked": 2,
+    "penetrating_pairs": 0,
+    "worst_mm": 1000.0,
+    "detail": {}
+  },
+  "mirror_symmetry_max_dev_mm": {
+    "Head": 2.352,
+    "Torso": 0.027,
+    "Pullover_Body": 4.244,
+    "Skirt_Pleated": 9.48
+  },
+  "left_right_pair_dev_mm": {
+    "Arm": 0.0,
+    "Leg": 0.0,
+    "Sleeve": 1.241,
+    "Sock": 0.0,
+    "Shoe_Upper": 0.0,
+    "Headphone_Cup": 0.0
+  },
+  "character_bounds_m": {
+    "min": [
+      -0.3349,
+      -0.1668,
+      0.0
+    ],
+    "max": [
+      0.3336,
+      0.1639,
+      1.6776
+    ]
+  },
+  "ground_contact_min_z_mm": 0.01,
+  "objects_outside_character_volume": [],
+  "object_count": 229,
+  "hair_strands": 96
+}
